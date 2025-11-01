@@ -11,7 +11,7 @@ import SwiftUI
 struct testegithubApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            registrationMenu()
         }
     }
 }
